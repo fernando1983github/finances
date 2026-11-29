@@ -2346,3 +2346,31 @@ include 2026_inversiones_schneider.journal
 2026-11-27 minisix
     expenses:food:groceries            $156
     assets:sivale:meals
+
+2026-11-27 cena | tacos
+    expenses:food:dining            $315
+    assets:cash:wallet
+
+2026-11-28 Esperanza | San Joaquin
+    expenses:food:dining                  $97
+    assets:sivale:meals
+
+2026-11-28 Santo Gallo | San Joaquin
+    expenses:food:dining                  $148
+    assets:sivale:meals
+
+2026-11-28 minisix
+    expenses:food:groceries            $117  ; coca y papas
+    assets:sivale:meals
+
+2026-11-28 minisix
+    expenses:food:groceries            $26  ; galletas cremax
+    assets:sivale:meals
+
+2026-11-29 luz | CFE
+    expenses:housing:utilities:electricity:puerta-toreo            $699
+    assets:sivale:services
+
+2026-11-29 Gas | Naturgy
+    expenses:housing:utilities:gas:puerta-toreo            $300
+    assets:sivale:services
