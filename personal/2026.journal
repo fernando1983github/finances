@@ -2374,3 +2374,7 @@ include 2026_inversiones_schneider.journal
 2026-11-29 Gas | Naturgy
     expenses:housing:utilities:gas:puerta-toreo            $300
     assets:sivale:services
+
+2026-11-29 ajuste pago huaraches y propina
+    expenses:misc                    $22
+    assets:cash:wallet
