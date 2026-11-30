@@ -2385,7 +2385,7 @@ include 2026_inversiones_schneider.journal
     assets:sivale:services
 
 2026-11-29 ajuste pago huaraches y propina
-    expenses:misc                    $22
+    expenses:misc:adjustments                    $22
     assets:cash:wallet
 
 2026-11-29 minisix
