@@ -1729,6 +1729,15 @@ include 2026_inversiones_schneider.journal
 2026-11-25 aguinaldo
     assets:bank:hsbc:checking       $55,119.79
     income:salary
+2026-11-30 nomina
+    assets:bank:hsbc:checking       $26,648.58
+    income:salary
+2026-11-30 vales restaurante | SIVALE
+    assets:sivale:meals             $3,566
+    income:benefits:sivale:meals
+2026-11-30 vales despensa | SIVALE
+    assets:sivale:pantry             $3,567
+    income:benefits:sivale:pantry
 
 
 #2026-10-15 * Sívale | Balance Realignment
@@ -2378,3 +2387,36 @@ include 2026_inversiones_schneider.journal
 2026-11-29 ajuste pago huaraches y propina
     expenses:misc                    $22
     assets:cash:wallet
+
+2026-11-29 minisix
+    expenses:food:groceries            $36  ; refresco
+    assets:sivale:meals
+
+2026-11-29 Envoltura regalo
+    expenses:entertainment          $55
+    assets:cash:wallet
+
+2026-11-29 corte de cabello
+    expenses:personal:grooming             $90
+    expenses:personal:tips                 $10
+    assets:cash:wallet
+
+2026-11-29 barbacoa
+    expenses:food:dining            $585
+    assets:cash:wallet
+
+2026-11-29 tortillas
+    expenses:food:dining            $25
+    assets:cash:wallet
+
+2026-11-29 K
+    expenses:food:dining            $31
+    assets:cash:wallet
+
+2026-11-29 micheladas
+    expenses:food:groceries                 $50  ;  cerveza
+    assets:cash:wallet
+
+2026-11-29 oxxo
+    expenses:food:groceries            $114
+    assets:sivale:meals
