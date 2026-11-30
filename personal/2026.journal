@@ -2420,3 +2420,7 @@ include 2026_inversiones_schneider.journal
 2026-11-29 oxxo
     expenses:food:groceries            $114
     assets:sivale:meals
+
+2026-11-30 Kids & Us | Certificacion Trinity
+    expenses:education:daughter:english  $856.86  ; member:daughter
+    assets:bank:banamex:checking
