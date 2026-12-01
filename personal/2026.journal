@@ -2376,6 +2376,18 @@ include 2026_inversiones_schneider.journal
     expenses:food:groceries            $26  ; galletas cremax
     assets:sivale:meals
 
+2026-11-28 ganchos transparentes para pared | Amazon
+    expenses:entertainment            $113.52
+    liabilities:credit:hsbc
+
+# corregir los conceptos
+2026-11-28 Compras carmen | Amazon
+    assets:receivables:wife            $348.7  ; Isdin fotoprotector fusion water magic spf 50
+    assets:receivables:wife            $390    ; Vichy mineral 89 booster hidratante
+    assets:receivables:wife            $392    ; La roche-posay anthelios uvmune, protector solar
+    assets:receivables:wife            $775    ; Moroccanoil spray protector calor
+    liabilities:credit:hsbc
+
 2026-11-29 luz | CFE
     expenses:housing:utilities:electricity:puerta-toreo            $699
     assets:sivale:services
@@ -2409,7 +2421,7 @@ include 2026_inversiones_schneider.journal
     expenses:food:dining            $25
     assets:cash:wallet
 
-2026-11-29 K
+2026-11-29 tienda K
     expenses:food:dining            $31
     assets:cash:wallet
 
@@ -2421,6 +2433,14 @@ include 2026_inversiones_schneider.journal
     expenses:food:groceries            $114
     assets:sivale:meals
 
+2026-11-30 Wife  ; reembolso de Carmen por orden de Amazon
+    assets:cash                      $1,905.7
+    assets:receivables:wife
+
 2026-11-30 Kids & Us | Certificacion Trinity
-    expenses:education:daughter:english  $856.86  ; member:daughter
-    assets:bank:banamex:checking
+    expenses:education:daughter:english  $866.75  ; member:daughter
+    liabilities:credit:hsbc
+
+2026-11-30 tintoreria
+    expenses:personal:clothing:dry-cleaning     $180
+    assets:cash:wallet
