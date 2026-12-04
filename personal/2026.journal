@@ -17,6 +17,7 @@ alias expenses:housing:utilities:gas:puerta-toreo:maintenance = housing:utilitie
 alias expenses:housing:utilities:electricity:puerta-toreo = housing:utilities:elect:pta-toreo
 alias expenses:housing:maintenance:puerta-toreo = housing:maint:pta-toreo
 alias expenses:housing:maintenance:san-pedro = housing:maint:san-pedro
+alias expenses:personal:clothing:dry-cleaning = housing:personal:cloting:dry-clng
 
 
 include accounts.journal
@@ -2382,10 +2383,10 @@ include 2026_inversiones_schneider.journal
 
 # corregir los conceptos
 2026-11-28 Compras carmen | Amazon
-    assets:receivables:wife            $348.7  ; Isdin fotoprotector fusion water magic spf 50
-    assets:receivables:wife            $390    ; Vichy mineral 89 booster hidratante
-    assets:receivables:wife            $392    ; La roche-posay anthelios uvmune, protector solar
-    assets:receivables:wife            $775    ; Moroccanoil spray protector calor
+    assets:receivable:wife            $348.7  ; Isdin fotoprotector fusion water magic spf 50
+    assets:receivable:wife            $390    ; Vichy mineral 89 booster hidratante
+    assets:receivable:wife            $392    ; La roche-posay anthelios uvmune, protector solar
+    assets:receivable:wife            $775    ; Moroccanoil spray protector calor
     liabilities:credit:hsbc
 
 2026-11-29 luz | CFE
@@ -2433,9 +2434,9 @@ include 2026_inversiones_schneider.journal
     expenses:food:groceries            $114
     assets:sivale:meals
 
-2026-11-30 Wife  ; reembolso de Carmen por orden de Amazon
-    assets:cash                      $1,905.7
-    assets:receivables:wife
+2026-11-30 Reembolso compras de Carmen  ; reembolso de Carmen por orden de Amazon
+    assets:cash:wallet                      $1,905.7
+    assets:receivable:wife
 
 2026-11-30 Kids & Us | Certificacion Trinity
     expenses:education:daughter:english  $866.75  ; member:daughter
@@ -2464,3 +2465,23 @@ include 2026_inversiones_schneider.journal
 2026-12-03 minisix
     expenses:food:groceries            $50  ; refresco
     assets:sivale:meals
+
+2026-12-04 Fortnight Payment Q1 Noviembre | Wife
+    expenses:household:fortnight         $4,600
+    assets:bank:banamex:checking
+
+2026-12-04 Fortnight Payment Q2 Noviembre | Wife
+    expenses:household:fortnight         $4,600
+    assets:bank:banamex:checking
+
+2026-12-04 Building Admin | MTTO DICIEMBRE B405
+    expenses:housing:maintenance:puerta-toreo         $1,550
+    assets:bank:banamex:checking
+
+2026-12-04 San Pedro | MTTO Diciembre 302
+    expenses:housing:maintenance:san-pedro         $280.32
+    assets:bank:banamex:checking
+
+2026-12-04 Kids & Us | Pago Diciembre Regina Cuervo
+    expenses:education:daughter:english  $2,305  ; member:daughter
+    assets:bank:banamex:checking

@@ -224,7 +224,7 @@ account income:benefits:sivale:services
 # assets:sivale:services (Servicios - for utilities like light, water, or gas)
 
 account assets:receivable:luis
-account assets:receivables:wife
+account assets:receivable:wife
 
 # 2. How to Record the "Income" (The Deposit)
 # When your employer deposits money into these cards, it isn't "Bank" money, but it is still income. You should record the movement from an income account to the specific card.
