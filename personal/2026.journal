@@ -2439,7 +2439,7 @@ include 2026_inversiones_schneider.journal
     assets:receivable:wife
 
 2026-11-30 Kids & Us | Certificacion Trinity
-    expenses:education:daughter:english  $866.75  ; member:daughter
+    expenses:education:daughter:english  $863.19  ; 40 euros, member:daughter
     liabilities:credit:hsbc
 
 2026-11-30 tintoreria
