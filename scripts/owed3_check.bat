@@ -40,8 +40,8 @@ if defined NAMES (
 )
 
 REM see the chronological list of every loan and repayment—along with the running balance after each transaction
-REM owed3_check.bat reg luis
-REM owed3_check.bat reg wife
+REM owed3_check.bat luis reg
+REM owed3_check.bat wife reg
 
 REM check balance
 REM owed3_check.bat luis
