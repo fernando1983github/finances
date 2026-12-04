@@ -2444,3 +2444,23 @@ include 2026_inversiones_schneider.journal
 2026-11-30 tintoreria
     expenses:personal:clothing:dry-cleaning     $180
     assets:cash:wallet
+
+2026-12-01 Ivan Tolama | December Rent
+    assets:bank:banamex:checking       $9,450
+    income:rent
+
+2026-12-02 desayuno granola fruta | Schneider
+    expenses:food:dining            $52
+    assets:sivale:meals
+
+2026-12-02 propina evento fin de año salon posa | Schneider
+    expenses:misc:adjustments            $200
+    assets:cash:wallet
+
+2026-12-03 desayuno chilaquiles | Puerta Toreo
+    expenses:food:dining            $110
+    assets:cash:wallet
+
+2026-12-03 minisix
+    expenses:food:groceries            $50  ; refresco
+    assets:sivale:meals
