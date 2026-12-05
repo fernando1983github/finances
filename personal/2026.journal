@@ -2485,3 +2485,14 @@ include 2026_inversiones_schneider.journal
 2026-12-04 Kids & Us | Pago Diciembre Regina Cuervo
     expenses:education:daughter:english  $2,305  ; member:daughter
     assets:bank:banamex:checking
+
+2026-12-04 uber | home->rocky's pizza
+    expenses:transportation:rideshare         $516.46
+    ; expenses:transportation:rideshare         $509.98
+    expenses:personal:tips         $15
+    liabilities:credit:hsbc
+
+2026-12-04 uber | rocky's pizza -> home
+    expenses:transportation:rideshare         $429.94
+    expenses:personal:tips         $15
+    liabilities:credit:hsbc
