@@ -1851,7 +1851,7 @@ include 2026_inversiones_schneider.journal
     assets:cash:wallet                   $100
     assets:bank:banamex:checking
 
-2026-10-23 estacionamiento | sanborns azcapo
+2026-10-23 estacionamiento | plaza azcapo
     expenses:entertainment:parking      $26
     assets:cash:wallet
 
@@ -2496,3 +2496,31 @@ include 2026_inversiones_schneider.journal
     expenses:transportation:rideshare         $429.94
     expenses:personal:tips         $15
     liabilities:credit:hsbc
+
+2026-12-05 minisix
+    expenses:food:groceries            $100
+    assets:sivale:meals
+
+2026-12-05 odontopediatra
+    expenses:health:medical            $500
+    assets:cash:wallet
+
+2026-12-05 estacionamiento | plaza azcapo
+    expenses:entertainment:parking      $26
+    assets:cash:wallet
+
+2026-12-05 libro para colorear | sanborns azcapo
+    expenses:entertainment:parking      $179
+    assets:sivale:meals
+
+2026-12-05 comida familia | chilli's parque toreo
+    expenses:food:dining             $600.6
+    assets:sivale:meals
+
+2026-12-05 prestamo Regina
+    assets:receivable:daughter          $500  ; se le perdieron antes de pagar en miniso
+    assets:cash:wallet
+
+2026-12-05 estacionamiento | parque toreo
+    expenses:entertainment:parking             $50
+    assets:cash:wallet
