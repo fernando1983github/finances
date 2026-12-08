@@ -2524,3 +2524,12 @@ include 2026_inversiones_schneider.journal
 2026-12-05 estacionamiento | parque toreo
     expenses:entertainment:parking             $50
     assets:cash:wallet
+
+2026-12-06 cochinita pibil
+    expenses:food:dining            $275
+    assets:receivable:luis          $275
+    assets:cash:wallet
+
+2026-12-06 Luis | Pago mitad cumpleaños Lety
+    assets:cash:wallet          $275
+    assets:receivable:luis
