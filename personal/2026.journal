@@ -2296,7 +2296,7 @@ include 2026_inversiones_schneider.journal
     expenses:entertainment            $195.99
     liabilities:credit:hsbc
 
-2026-11-20 mcDonalds | 
+2026-11-20 mcDonalds | Distrito Polanco
     expenses:food:dining            $169
     assets:sivale:meals
 
@@ -2489,6 +2489,7 @@ include 2026_inversiones_schneider.journal
 2026-12-04 uber | home->rocky's pizza
     expenses:transportation:rideshare         $516.46
     ; expenses:transportation:rideshare         $509.98
+    expenses:transportation:tolls             $54.7
     expenses:personal:tips         $15
     liabilities:credit:hsbc
 
@@ -2514,7 +2515,8 @@ include 2026_inversiones_schneider.journal
     assets:sivale:meals
 
 2026-12-05 comida familia | chilli's parque toreo
-    expenses:food:dining             $600.6
+    expenses:food:dining             $546
+    expenses:food:tips            $54.60
     assets:sivale:meals
 
 2026-12-05 prestamo Regina
@@ -2530,6 +2532,14 @@ include 2026_inversiones_schneider.journal
     assets:receivable:luis          $275
     assets:cash:wallet
 
+2026-12-06 oxxo
+    expenses:food:groceries            $86
+    assets:sivale:meals
+
 2026-12-06 Luis | Pago mitad cumpleaños Lety
     assets:cash:wallet          $275
     assets:receivable:luis
+
+2026-12-07 mcDonalds | Distrito Polanco
+    expenses:food:dining            $194
+    assets:sivale:meals
