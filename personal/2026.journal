@@ -1375,7 +1375,7 @@ include 2026_inversiones_schneider.journal
     expenses:food:dining             $30
     assets:cash:wallet
 
-2026-10-07 estacionamiento | Coprorativo Legaria
+2026-10-07 estacionamiento | Corporativo Legaria
     expenses:entertainment:parking            $60
     assets:cash:wallet
 
@@ -1497,7 +1497,7 @@ include 2026_inversiones_schneider.journal
     expenses:food:dining           $74
     liabilities:credit:hsbc
 
-2026-10-14 Tienda K | Coprorativo Legaria
+2026-10-14 Tienda K | Corporativo Legaria
     expenses:food:groceries            $92
     assets:cash:wallet
 
@@ -2543,3 +2543,15 @@ include 2026_inversiones_schneider.journal
 2026-12-07 mcDonalds | Distrito Polanco
     expenses:food:dining            $194
     assets:sivale:meals
+
+2026-12-09 Tienda K | Corporativo Legaria
+    expenses:food:groceries            $16.5
+    assets:cash:wallet
+
+2026-12-09 starbucks | Rio San Joaquin
+    expenses:food:dining             $65.45
+    liabilities:credit:hsbc
+
+2026-12-09 estacionamiento | Corporativo Legaria
+    expenses:entertainment:parking            $0
+    assets:cash:wallet
