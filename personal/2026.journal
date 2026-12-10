@@ -2553,5 +2553,15 @@ include 2026_inversiones_schneider.journal
     liabilities:credit:hsbc
 
 2026-12-09 estacionamiento | Corporativo Legaria
-    expenses:entertainment:parking            $0
+    expenses:entertainment:parking            $54
     assets:cash:wallet
+
+2026-12-10 gas station  ; odometer:43762  ; lago chiem
+    expenses:car:fuel                $1,086  ; 45.842 L @ $23.69
+    liabilities:credit:hsbc
+    expenses:car:tips                $10
+    assets:cash:wallet               $-10
+
+2026-11-25 End of year Digital Meeting | Schneider
+    expenses:food:dining      $161.11  ; pizza costco
+    assets:bank:hsbc:checking
