@@ -44,3 +44,6 @@ pause
 ::checkRegsNoDefault2.bat hsbc:checking 2026
 ::checkRegsNoDefault2.bat hsbc:checking "2026-12"
 ::checkRegsNoDefault2.bat hsbc:checking "thismonth"
+
+REM hledger -f ~/master.journal reg -p "2026/06" -X $ --related assets --related income
+REM checkRegsNoDefault2.bat expenses "2026/06"
