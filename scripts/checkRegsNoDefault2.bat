@@ -11,7 +11,7 @@ GOTO validate_period
 
 :interactive_mode
 SET /P "ACCOUNT=Enter account (leave blank for all accounts): "
-echo Enter date range (e.g., 2026/10/01 to 2026/11/01, 2026-10, or this month):
+echo Enter date range (e.g., 2026/10/01 to 2026/11/01, 2026-10, or thismonth):
 SET /P "PERIOD=Period: "
 
 :validate_period
@@ -41,3 +41,6 @@ pause
 ::checkRegsNoDefault2.bat fuel "2026/10"
 ::checkRegsNoDefault2.bat "" "2026/10"
 ::checkRegsNoDefault2.bat "" "2026"
+::checkRegsNoDefault2.bat hsbc:checking 2026
+::checkRegsNoDefault2.bat hsbc:checking "2026-12"
+::checkRegsNoDefault2.bat hsbc:checking "thismonth"
