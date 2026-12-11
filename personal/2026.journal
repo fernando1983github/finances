@@ -25,8 +25,15 @@ include accounts.journal
 include 2026_inversiones.journal
 include 2026_inversiones_schneider.journal
 
-
-
+# ; Monthly budget targets for 2026
+# ~ monthly from 2026-01-01 to 2027-03-31
+#     expenses:housing:maintenance:puerta-toreo         $1,550
+#     expenses:housing:maintenance:san-pedro         $280.32
+#     equity:budget
+# 
+# ~ monthly from 2026-01-01    rentx
+#     expenses:housing:maintenance:puerta-toreo  $1,550
+#     assets:bank:banamex:checking
 
 # Since you are receiving money for his insurance, this usually implies you are paying the bill on his behalf, or he is paying you back. Using a Liability account is best so that his money doesn't look like "Income" (which would falsely inflate your earnings).
 #When he pays you:
