@@ -2563,6 +2563,10 @@ include 2026_inversiones_schneider.journal
     expenses:entertainment:parking            $54
     assets:cash:wallet
 
+2026-12-09 minisix
+    expenses:food:groceries            $209
+    assets:sivale:meals
+
 2026-12-10 gas station  ; odometer:43762  ; lago chiem
     expenses:car:fuel                $1,086  ; 45.842 L @ $23.69
     liabilities:credit:hsbc
