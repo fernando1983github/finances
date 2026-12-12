@@ -2572,3 +2572,15 @@ include 2026_inversiones_schneider.journal
 2026-12-10 End of year Digital Meeting | Schneider
     expenses:food:dining      $161.11  ; pizza costco
     assets:bank:hsbc:checking
+
+2026-12-12 deposito | Amazon
+    expenses:entertainment            $20
+    liabilities:credit:hsbc
+
+2026-12-12 almohadillas jabra evolve2 65 | Amazon
+    expenses:entertainment            $245.52
+    liabilities:credit:hsbc
+
+2026-12-12 funda transporte switch2 | Amazon
+    expenses:entertainment            $399
+    liabilities:credit:hsbc
