@@ -2588,3 +2588,19 @@ include 2026_inversiones_schneider.journal
 2026-12-12 funda transporte switch2 | Amazon
     expenses:entertainment            $399
     liabilities:credit:hsbc
+
+2026-12-12 cumpleaños abuelita carmen
+    expenses:food:groceries                 $70  ;  2 caguamas cerveza y 2 latas, mitad Arturo
+    assets:cash:wallet
+
+2026-12-12 mcDonalds | Plaza Samara
+    expenses:food:dining            $459
+    assets:cash:wallet
+
+2026-12-12 juego pera y sillones masaje | Plaza Samara
+    expenses:entertainment      $40
+    assets:cash:wallet
+
+2026-12-12 estacionamiento | Plaza Samara
+    expenses:entertainment:parking            $54
+    assets:cash:wallet
