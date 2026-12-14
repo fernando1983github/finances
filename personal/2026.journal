@@ -1512,7 +1512,7 @@ include 2026_inversiones_schneider.journal
     expenses:food:groceries            $89
     assets:sivale:meals
 
-2026-03-15 restaurante (chillis) | Parque Toreo
+2026-03-15 restaurante (chilli's) | Parque Toreo
     expenses:food:dining                  $1,075
     assets:bank:banamex:checking     ; ****8094
 
@@ -2607,6 +2607,11 @@ include 2026_inversiones_schneider.journal
 
 2026-12-13 minisix
     expenses:food:groceries            $75
+    assets:sivale:meals
+
+2026-12-13 comida familia | chilli's parque toreo
+    expenses:food:dining             $894
+    expenses:food:tips            $89.4
     assets:sivale:meals
 
 2026-12-13 Cinturones | Liverpool Parque Toreo
