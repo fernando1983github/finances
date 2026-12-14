@@ -2604,3 +2604,17 @@ include 2026_inversiones_schneider.journal
 2026-12-12 estacionamiento | Plaza Samara
     expenses:entertainment:parking            $54
     assets:cash:wallet
+
+2026-12-13 minisix
+    expenses:food:groceries            $75
+    assets:sivale:meals
+
+2026-12-13 Cinturones | Liverpool Parque Toreo
+    expenses:personal:clothing          $328.3  ; hickok, original price $469, 30% discount
+    expenses:personal:clothing          $461.3  ; penguin, original price $659, 30% discount
+    expenses:personal:clothing          $419.3  ; perry ellis, original price $599, 30% discount
+    liabilities:credit:hsbc
+
+2026-12-14 desayuno chilaquiles
+    expenses:food:dining            $70
+    assets:cash:wallet
