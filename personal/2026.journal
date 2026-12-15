@@ -2623,3 +2623,13 @@ include 2026_inversiones_schneider.journal
 2026-12-14 desayuno chilaquiles
     expenses:food:dining            $70
     assets:cash:wallet
+
+2026-12-15 funda transporte switch2 | Amazon
+    expenses:entertainment            $479.85  ; plataforma tortuga, $189.86 envio $289.99
+    expenses:entertainment            $227.92  ; estuche 48 cartuchos switch2
+    expenses:entertainment            $1,578.33  ; 
+    liabilities:credit:hsbc
+
+2026-12-15 Telcel personal | Monthly Phone Plan
+    expenses:utilities:cellphone            $579
+    liabilities:credit:hsbc
