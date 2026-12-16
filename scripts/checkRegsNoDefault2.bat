@@ -48,3 +48,5 @@ pause
 REM hledger -f ~/master.journal reg -p "2026/06" -X $ --related assets --related income
 REM checkRegsNoDefault2.bat expenses "2026/06"
 REM checkRegsNoDefault2.bat hsbc:checking 2026
+REM shows register for entertainment, hides account rent, from period november 2026
+REM hledger -f ~/master.journal reg entertainment not:rent --drop=1 -p 2026-11 -X $
