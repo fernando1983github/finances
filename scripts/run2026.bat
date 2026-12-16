@@ -1,5 +1,5 @@
 @echo off
-
+chcp 65001
 ::This needed to be run before adding a transaction
 REM to run on a cmd(ms-dos) windows
 REM This command only fixes the current window. If you close the Command Prompt and open a new one, you will need to type chcp 65001 again.
@@ -7,6 +7,8 @@ REM chcp 65001
 
 REM powershell
 REM $OutputEncoding = [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+
+REM consider use %USERPROFILE%\ instead of ~\
 
 REM cls
 echo MONTHLY
@@ -75,3 +77,4 @@ hledger -f ~/master.journal is -BMTsS --drop=1 -p 2026
 :: hledger -f ~/master.journal is -QBTt
 
 
+chcp.com 850

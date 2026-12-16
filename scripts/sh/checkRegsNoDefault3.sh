@@ -48,5 +48,5 @@ echo
 
 hledger -f "$HOME/master.journal" reg "${QUERY_ARGS[@]}" --drop=1 -p "$PERIOD" -X '$'
 
-read -n 1 -s -r -p "Press any key to continue..."
+# read -n 1 -s -r -p "Press any key to continue..."
 echo

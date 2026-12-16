@@ -2633,3 +2633,7 @@ include 2026_inversiones_schneider.journal
 2026-12-15 Telcel personal | Monthly Phone Plan
     expenses:utilities:cellphone            $579
     assets:bank:banamex:checking
+
+2026-12-15 minisix
+    expenses:food:groceries            $101
+    assets:sivale:meals
