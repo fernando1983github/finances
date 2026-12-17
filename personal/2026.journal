@@ -2637,3 +2637,23 @@ include 2026_inversiones_schneider.journal
 2026-12-15 minisix
     expenses:food:groceries            $101
     assets:sivale:meals
+
+2026-12-16 starbucks | Rio San Joaquin
+    expenses:food:dining             $84
+    liabilities:credit:hsbc
+
+2026-12-16 Tienda K | Corporativo Legaria
+    expenses:food:groceries            $93.5
+    assets:sivale:meals
+
+2026-12-16 estacionamiento | Corporativo Legaria
+    expenses:entertainment:parking            $54
+    assets:cash:wallet
+
+2026-12-16 minisix
+    expenses:food:groceries            $133
+    assets:sivale:meals
+
+2026-12-17 ATM | Withdrawal
+    assets:cash:wallet              $4,500
+    assets:bank:hsbc:checking
