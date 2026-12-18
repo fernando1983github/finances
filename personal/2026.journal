@@ -2657,3 +2657,7 @@ include 2026_inversiones_schneider.journal
 2026-12-17 ATM | Withdrawal
     assets:cash:wallet              $4,500
     assets:bank:hsbc:checking
+
+2026-12-18 Chrono trigger | Play store
+    expenses:digital            $115
+    liabilities:credit:hsbc
