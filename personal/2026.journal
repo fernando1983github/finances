@@ -2669,3 +2669,7 @@ include 2026_inversiones_schneider.journal
 2026-12-18 estacionamiento | Walmart Toreo
     expenses:entertainment:parking      $28
     assets:cash:wallet
+
+2026-12-16 minisix
+    expenses:food:alcohol            $150
+    assets:sivale:meals
