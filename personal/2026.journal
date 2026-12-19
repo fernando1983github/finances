@@ -2661,3 +2661,11 @@ include 2026_inversiones_schneider.journal
 2026-12-18 Chrono trigger | Play store
     expenses:digital            $115
     liabilities:credit:hsbc
+
+2026-12-18 mcDonalds | walmart toreo
+    expenses:food:dining            $239
+    assets:sivale:meals
+
+2026-12-18 estacionamiento | Walmart Toreo
+    expenses:entertainment:parking      $28
+    assets:cash:wallet
