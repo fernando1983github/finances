@@ -2670,6 +2670,10 @@ include 2026_inversiones_schneider.journal
     expenses:entertainment:parking      $28
     assets:cash:wallet
 
-2026-12-16 minisix
+2026-12-19 minisix
     expenses:food:alcohol            $150
-    assets:sivale:meals
+    assets:cash:wallet
+
+2026-12-19 micheladas
+    expenses:food:groceries                 $150  ;  cerveza
+    assets:cash:wallet
