@@ -2678,6 +2678,10 @@ include 2026_inversiones_schneider.journal
     expenses:food:groceries                 $150  ;  cerveza
     assets:cash:wallet
 
+2026-12-20 Liverpool | gift card  ; given by hsbc promotions
+    assets:giftcards:liverpool    $700
+    income:gifts
+
 2026-12-20 comics | Sanborns webtoon ; School bus graveyard 1
     expenses:entertainment:books        $399
     liabilities:credit:hsbc

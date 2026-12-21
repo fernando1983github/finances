@@ -223,6 +223,8 @@ account income:benefits:sivale:pantry
 account income:benefits:sivale:meals
 account income:benefits:sivale:services
 
+account income:gifts
+
 # assets:sivale:pantry (Despensa - for groceries, usually accepted at supermarkets)
 # assets:sivale:meals (Restaurante - for prepared food/restaurants)
 # assets:sivale:services (Servicios - for utilities like light, water, or gas)
