@@ -1746,6 +1746,10 @@ include 2026_inversiones_schneider.journal
 2026-11-30 vales despensa | SIVALE
     assets:sivale:pantry             $3,567
     income:benefits:sivale:pantry
+#---
+2026-12-15 nomina
+    assets:bank:hsbc:checking       $26,567.39
+    income:salary
 
 
 #2026-10-15 * Sívale | Balance Realignment
@@ -2577,10 +2581,6 @@ include 2026_inversiones_schneider.journal
     expenses:food:dining      $161.11  ; pizza costco
     assets:bank:hsbc:checking
 
-2026-12-12 deposito | Amazon
-    expenses:entertainment            $20
-    liabilities:credit:hsbc
-
 2026-12-12 almohadillas jabra evolve2 65 | Amazon
     expenses:entertainment            $245.52
     liabilities:credit:hsbc
@@ -2676,4 +2676,25 @@ include 2026_inversiones_schneider.journal
 
 2026-12-19 micheladas
     expenses:food:groceries                 $150  ;  cerveza
+    assets:cash:wallet
+
+2026-12-20 comics | Sanborns webtoon ; School bus graveyard 1
+    expenses:entertainment:books        $399
+    liabilities:credit:hsbc
+
+2026-12-20 Moshi moshi | family dinner  ; Carmen pago, mi tarjeta no paso, ni la de comida ni la de credito
+    expenses:food:dining              $1,103
+    expenses:food:tips                $110.3
+    liabilities:reimbursement:wife
+
+2026-12-20 Pay wife back for family dinner  ; Reembolso Carmen comida moshi moshi
+    liabilities:reimbursement:wife   $1,213.3
+    assets:bank:banamex:checking
+
+2026-12-20 helado Santa clara | parque toreo
+    expenses:food:treats            $283
+    assets:sivale:meals
+
+2026-12-20 estacionamiento | parque toreo
+    expenses:entertainment:parking            $75
     assets:cash:wallet

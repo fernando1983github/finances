@@ -57,6 +57,8 @@ account income:rewards:cashback
 
 # credit cards are tracked as liability accounts because they represent money you owe to the bank, rather than money you own
 account liabilities:credit:hsbc
+# money I owe
+account liabilities:reimbursement:wife
 
 
 alias banamex=assets:bank:banamex:checking
@@ -185,6 +187,7 @@ account expenses:food:dining  ; how much you spend on
 account expenses:food:tips
 account expenses:food:alcohol
 account expenses:misc:adjustments
+account expenses:food:treats
 
 # 2026-04-15 Starbucks | Coffee
 #     expenses:food:snacks            $85.00
@@ -224,6 +227,7 @@ account income:benefits:sivale:services
 # assets:sivale:meals (Restaurante - for prepared food/restaurants)
 # assets:sivale:services (Servicios - for utilities like light, water, or gas)
 
+# money taht is owed to me
 account assets:receivable:luis
 account assets:receivable:wife
 account assets:receivable:daughter

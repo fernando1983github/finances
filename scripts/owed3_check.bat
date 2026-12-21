@@ -34,9 +34,9 @@ for %%A in (%*) do (
 )
 
 if defined NAMES (
-    hledger -f "%USERPROFILE%\master.journal" !CMD! !OPTS! "assets:receivable:(!NAMES!)"
+    hledger -f "%USERPROFILE%\master.journal" !CMD! !OPTS! "assets:receivable:(!NAMES!)" "liabilities:reimbursement:(!NAMES!)"
 ) else (
-    hledger -f "%USERPROFILE%\master.journal" !CMD! !OPTS! "assets:receivable"
+    hledger -f "%USERPROFILE%\master.journal" !CMD! !OPTS! "assets:receivable" "liabilities:reimbursement"
 )
 
 REM see the chronological list of every loan and repayment—along with the running balance after each transaction
