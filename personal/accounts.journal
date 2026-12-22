@@ -141,6 +141,7 @@ account expenses:subscriptions:spotify
 
 account expenses:leisure:holidays
 account expenses:family:gifts
+account expenses:gifts:christmas
 
 # Explicitly map your shortened parent names to Accounting Types
 #account hsg   ; type: X

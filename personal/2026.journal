@@ -2702,3 +2702,15 @@ include 2026_inversiones_schneider.journal
 2026-12-20 estacionamiento | parque toreo
     expenses:entertainment:parking            $75
     assets:cash:wallet
+
+2026-12-21 regalos navidad | walmart toreo
+    expenses:gifts:christmas           $999  ; barbie dia de supermercado
+    expenses:gifts:christmas           $599  ; barbie careers dentista
+    expenses:gifts:christmas           $559  ; barbie chelsea veterinaria
+    expenses:gifts:christmas           $229  ; hamster lego creator
+    expenses:gifts:christmas           $239  ; la squish, squishy pan
+    liabilities:credit:hsbc
+
+2026-12-21 estacionamiento | parque toreo
+    expenses:entertainment:parking            $50
+    assets:cash:wallet
