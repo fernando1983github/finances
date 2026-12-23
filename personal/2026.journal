@@ -2714,3 +2714,7 @@ include 2026_inversiones_schneider.journal
 2026-12-21 estacionamiento | parque toreo
     expenses:entertainment:parking            $50
     assets:cash:wallet
+
+2026-12-23 minisix
+    expenses:food:groceries            $129
+    assets:sivale:meals
