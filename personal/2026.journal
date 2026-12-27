@@ -2722,3 +2722,11 @@ include 2026_inversiones_schneider.journal
 2026-12-23 Cumpleaños Lupe | Ribs Azcapotzalco  ; $2,712 / 3 = $904 x 1.1 = $994.4; suegra dio $1000, repartimos 500 entre ambos; $2,712 / 2 = $1,356 x 1.1 = $1,491.6 - $500 = $991.6
     expenses:food:dining             $991.6
     assets:cash:wallet
+
+2026-12-26 Estacionamiento | Plaza Carso
+    expenses:entertainment:parking             $81
+    assets:cash:wallet
+
+2026-12-26 minisix
+    expenses:food:groceries            $50
+    assets:sivale:meals
