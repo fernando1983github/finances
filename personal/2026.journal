@@ -1079,7 +1079,7 @@ include 2026_inversiones_schneider.journal
     assets:cash:wallet
 
 2026-09-04 micheladas
-    expenses:food:dining            $400
+    expenses:food:alcohol            $400
     assets:cash:wallet
 
 2026-09-01 Ivan Tolama | September Rent
@@ -1213,7 +1213,7 @@ include 2026_inversiones_schneider.journal
     assets:cash:wallet
 
 2026-09-13 micheladas
-    expenses:food:groceries                 $150  ;  cerveza
+    expenses:food:alcohol                 $150  ;  cerveza
     assets:cash:wallet
 
 2026-09-15 comida | casa lety
@@ -1298,7 +1298,7 @@ include 2026_inversiones_schneider.journal
     expenses:health:pharmacy
 
 2026-10-02 micheladas
-    expenses:food:groceries                 $200  ;  cerveza
+    expenses:food:alcohol                 $200  ;  cerveza
     assets:cash:wallet
 
 2026-10-02 Farmacia Guadalajara | medicinas dolor estomago Regina
@@ -1400,7 +1400,7 @@ include 2026_inversiones_schneider.journal
     liabilities:credit:hsbc
 
 2026-10-10 micheladas
-    expenses:food:groceries                 $300  ;  cerveza
+    expenses:food:alcohol                 $300  ;  cerveza
     assets:cash:wallet
 
 2026-10-10 minisix
@@ -1730,6 +1730,9 @@ include 2026_inversiones_schneider.journal
 2026-10-31 vales despensa | SIVALE
     assets:sivale:pantry             $3,567
     income:benefits:sivale:pantry
+2026-10-30 vales servicios | SIVALE
+    assets:sivale:services             $450
+    income:benefits:sivale:services
 #---
 2026-11-15 nomina
     assets:bank:hsbc:checking       $26,567.39
@@ -1746,10 +1749,22 @@ include 2026_inversiones_schneider.journal
 2026-11-30 vales despensa | SIVALE
     assets:sivale:pantry             $3,567
     income:benefits:sivale:pantry
+2026-11-30 vales servicios | SIVALE
+    assets:sivale:services             $450
+    income:benefits:sivale:services
 #---
 2026-12-15 nomina
     assets:bank:hsbc:checking       $26,567.39
     income:salary
+2026-12-22 nomina
+    assets:bank:hsbc:checking       $26,568.60
+    income:salary
+2026-12-22 vales restaurante | SIVALE
+    assets:sivale:meals             $3,566
+    income:benefits:sivale:meals
+2026-12-22 vales despensa | SIVALE
+    assets:sivale:pantry             $3,567
+    income:benefits:sivale:pantry
 
 
 #2026-10-15 * Sívale | Balance Realignment
@@ -1825,7 +1840,7 @@ include 2026_inversiones_schneider.journal
     assets:bank:banamex:checking
 
 2026-10-18 micheladas
-    expenses:food:dining            $100
+    expenses:food:alcohol            $100
     assets:cash:wallet
 
 2026-10-19 mcDonalds | periferico
@@ -1940,7 +1955,7 @@ include 2026_inversiones_schneider.journal
     liabilities:credit:hsbc
 
 2026-10-10 micheladas
-    expenses:food:groceries                 $50  ;  cerveza
+    expenses:food:alcohol                 $50  ;  cerveza
     assets:cash:wallet
 
 2026-10-31 estacionamiento | Centro tlalnepantla
@@ -2345,7 +2360,7 @@ include 2026_inversiones_schneider.journal
     liabilities:credit:hsbc
 
 2026-11-25 Cama tipo loft individual | Amazon
-    expenses:entertainment            $6,626.35
+    expenses:home:furniture            $6,626.35
     liabilities:credit:hsbc
 
 2026-11-25 HSBC | Credit Card Payment
@@ -2438,7 +2453,7 @@ include 2026_inversiones_schneider.journal
     assets:cash:wallet
 
 2026-11-29 micheladas
-    expenses:food:groceries                 $50  ;  cerveza
+    expenses:food:alcohol                 $50  ;  cerveza
     assets:cash:wallet
 
 2026-11-29 oxxo
@@ -2624,10 +2639,10 @@ include 2026_inversiones_schneider.journal
     expenses:food:dining            $70
     assets:cash:wallet
 
-2026-12-15 funda transporte switch2 | Amazon
+2026-12-15 compras en linea | Amazon
     expenses:entertainment            $479.85  ; plataforma tortuga, $189.86 envio $289.99
     expenses:entertainment            $227.92  ; estuche 48 cartuchos switch2
-    expenses:entertainment            $1,578.33  ; 
+    expenses:entertainment            $1,578.33  ; Metroid dread
     liabilities:credit:hsbc
 
 2026-12-15 Telcel personal | Monthly Phone Plan
@@ -2675,7 +2690,7 @@ include 2026_inversiones_schneider.journal
     assets:cash:wallet
 
 2026-12-19 micheladas
-    expenses:food:groceries                 $150  ;  cerveza
+    expenses:food:alcohol                 $150  ;  cerveza
     assets:cash:wallet
 
 2026-12-20 Liverpool | gift card  ; given by hsbc promotions
@@ -2730,3 +2745,16 @@ include 2026_inversiones_schneider.journal
 2026-12-26 minisix
     expenses:food:groceries            $50
     assets:sivale:meals
+
+2026-12-27 micheladas
+    expenses:food:alcohol                 $150  ;  cerveza
+    assets:cash:wallet
+
+2026-12-27 Atlas | Rosario Town Center
+    expenses:home:furniture                 $1,499  ; protector bamboo luxe
+    expenses:home:furniture                 $3,995  ; colchon roomi smile individual
+    assets:bank:banamex:checking
+
+2026-12-28 HSBC | Credit Card Payment
+    liabilities:credit:hsbc           $31,730.47
+    assets:bank:hsbc:checking
