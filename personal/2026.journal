@@ -2785,3 +2785,11 @@ include 2026_inversiones_schneider.journal
     expenses:food:tips              $70
     assets:cash:wallet              $-70
     assets:sivale:meals
+
+2026-12-30 minisix
+    expenses:food:groceries            $139
+    assets:cash:wallet
+
+2026-12-31 compras en linea | Amazon
+    expenses:entertainment            $8,999  ; Samsung A57 5G, 256GB, precio original $10,799
+    liabilities:credit:hsbc
