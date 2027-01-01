@@ -11,3 +11,4 @@ P 2026-12-01 EUR $21.33
 include accounts.journal
 include 2025.journal
 include 2026.journal
+include 2027.journal
